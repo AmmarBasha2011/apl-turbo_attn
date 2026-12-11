@@ -1,0 +1,20 @@
+{
+  "name": "turbo_attn",
+  "package": "turbo-attn",
+  "version": "1.0.0",
+  "title": "مكتبة turbo_attn للغة APL",
+  "description": "مكتبة tkv للغة APL. كلمات عربية للغة APL تلف حزمة tkv.",
+  "entry": "turbo_attn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "turbo-attn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "turbo_attn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-turbo_attn"
+}
