@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة turbo_attn للغة APL
 
 مكتبة tkv للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tkv`.
